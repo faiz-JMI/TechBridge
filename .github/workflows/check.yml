@@ -1,0 +1,41 @@
+name: Test TechBridge
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Test local and static student journeys
+        run: BROWSER_PATH="$(command -v google-chrome)" npm test
+      - uses: actions/upload-artifact@v4
+        with:
+          name: techbridge-static
+          path: dist/
+          if-no-files-found: error
+      - name: Package the tested site for Pages
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist
+  publish:
+    needs: check
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    concurrency:
+      group: techbridge-pages
+      cancel-in-progress: false
+    steps:
+      - name: Publish TechBridge
+        id: deployment
+        uses: actions/deploy-pages@v4

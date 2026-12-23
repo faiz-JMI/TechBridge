@@ -1,0 +1,923 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Explore four tech careers through branch-specific simulations, weekly projects and Indian placement notices for Mechanical, Civil and Electrical students.">
+<meta name="theme-color" content="#ffffff"><meta name="referrer" content="no-referrer">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Cpath d='M2 32Q18 -20 34 32M10 32Q18 3 26 32' stroke='%23125fea' stroke-width='4' fill='none'/%3E%3C/svg%3E">
+<title>TechBridge · Explore tech careers</title>
+<style>
+*{box-sizing:border-box}
+:root{--blue:#125fea;--ink:#131923;--muted:#545e70;--edge:#e2e6ec}
+body{margin:0;color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+main,nav,.hero{width:min(1130px,89%);margin:auto}
+a{color:#115bd7;text-decoration:none;font-weight:550}a:hover{text-decoration:underline}
+button,input,select{font:inherit;color:inherit;border:1px solid var(--edge);background:white;border-radius:14px;padding:11px 16px}
+button,select,summary{cursor:pointer}button{font-weight:600;font-size:14px}
+button:hover{border-color:var(--blue)}
+:focus-visible{outline:3px solid #0b72f6;outline-offset:4px}
+nav,.row,.links,.brand,.actions,.primary,.ghost{display:flex;align-items:center;gap:14px}
+nav,.row{justify-content:space-between}
+nav{height:76px}nav a{color:var(--ink);font-size:15px}.links{gap:36px}.brand{font-size:23px;letter-spacing:-1.1px;font-weight:700;gap:8px}
+.brand:hover,.primary:hover,.ghost:hover{text-decoration:none}
+#ask,.primary,.ghost{border-radius:32px;padding:13px 24px;justify-content:center;font-size:15px}
+#ask{display:flex;align-items:center;background:var(--ink);color:white;border:none;gap:8px;padding:10px 19px;font-size:14px}
+#ask:hover{background:#273854}
+.primary{background:var(--blue);color:white;border:0}.primary:hover{background:#084eba}.ghost{border:1px solid #cdd5e2;color:#1b2533;background:#ffffff99}.ghost:hover{background:white}
+header{background:linear-gradient(170deg,#fff 12%,#f5f9ff 57%,#e3eeff);overflow:hidden;border-top:1px solid #eff2f7}
+.hero{position:relative;display:flex;align-items:center;min-height:clamp(485px,40vw,575px);isolation:isolate}
+#art{width:73%;position:absolute;left:41%;bottom:0;z-index:-1;overflow:visible}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(60px,5.9vw,88px);line-height:1.01;letter-spacing:-.065em;margin:18px 0 22px;font-weight:650}
+h1 span{color:var(--blue)}h2{font-size:clamp(29px,2.7vw,42px);letter-spacing:-.05em;line-height:1.13;font-weight:650}
+h3{line-height:1.3;letter-spacing:-.025em;font-size:22px}p,footer{color:var(--muted)}
+.intro{padding:48px 0;max-width:51%}.intro p{max-width:430px;font-size:19px;line-height:1.5;letter-spacing:-.2px}
+small{font-weight:650;letter-spacing:1.4px;color:#1b5fcb;font-size:12px}.actions{margin-top:29px;flex-wrap:wrap}
+.section{margin:50px 0 23px}.section p{margin-top:9px;font-size:17px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{text-align:left;position:relative;border:1px solid transparent;padding:25px;display:flex;flex-direction:column;border-radius:25px;align-items:start;background:linear-gradient(132deg,#f1f7ff,#e1eeff);font-weight:400}
+.card:nth-child(2){background:linear-gradient(132deg,#f6f4ff,#ece5ff)}
+.card:nth-child(3){background:linear-gradient(132deg,#effbf9,#dcf5ef)}
+.card strong{letter-spacing:-.04em;font-size:23px;line-height:1.2}
+.card svg{width:107px;height:92px;margin:0 0 16px -7px;overflow:visible}
+.card span{font-size:15px;margin-top:9px;color:#495465}
+.card em{position:absolute;top:21px;right:21px;background:#ffffffcc;border-radius:50%;display:grid;place-items:center;width:36px;height:36px;font:21px/1 Arial}
+.card[aria-pressed=true] em,.card:hover em{background:#15253b;color:white}
+.card[aria-pressed=true]{border-color:#8daee4}
+article,dialog{border:1px solid var(--edge);border-radius:26px;background:white;padding:32px;margin-top:24px}
+article h2{font-size:29px;margin-top:8px}article p{margin:12px 0 19px}article a{font-size:15px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:36px}
+.log{padding:27px;border-radius:18px;background:#142543;color:white;align-self:start}
+.log small{color:#b6d5ff}.bar{display:grid;grid-template-columns:52px 1fr 50px;align-items:center;gap:10px;font-size:14px;margin-top:17px}
+.bar span{background:#284367;border-radius:5px}.bar i{display:block;height:12px;background:#7eddda;border-radius:5px}.bar:nth-child(odd) i{background:#94baff}
+.options{display:flex;flex-wrap:wrap;gap:7px;margin:16px 0}.options button[aria-pressed=true]{background:#163e86;color:white}
+#role{display:block;margin-bottom:10px}#feedback{font-size:15px}#ratings{margin:0;font-size:14px}
+#reflect{margin-top:20px}details,label{border-top:1px solid var(--edge);padding:16px 0}summary{font-weight:600}
+label{display:flex;gap:12px;align-items:center;cursor:pointer}input[type=checkbox]{accent-color:var(--blue);width:20px;height:20px;flex:none}input:checked+span{text-decoration:line-through;color:#677487}
+#plan a{display:inline-block;margin:14px 25px 0 0}#plan{background:#f7f9fc;border:0}
+footer{font-size:14px;padding:25px 0 45px}dialog{margin:auto;width:min(480px,95%);color:inherit;padding:24px}dialog::backdrop{background:#0d1c3966;backdrop-filter:blur(6px)}#history{overflow:auto;max-height:36vh;margin:16px 0}#history p{padding:12px 15px;background:#eef3fb;border-radius:15px;margin:8px 0;overflow-wrap:anywhere}#history p.mine{background:#1758de;color:white;margin-left:15%}form{display:flex;gap:6px;margin-top:10px}form input{min-width:0;flex:1}dialog small{display:block;margin-top:12px}dialog button{margin:2px;padding:9px 11px}select{font-size:15px}
+[id]{scroll-margin-top:20px}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.card,.primary,#ask{transition:transform .24s,background .24s}.card:hover,.primary:hover,#ask:hover{transform:translateY(-3px)}}
+@media(max-width:960px){.links{gap:17px}.intro p{font-size:17px}.actions{gap:8px}.actions a{padding:12px 15px;font-size:14px}.card{padding:18px}.cards{gap:12px}.card strong{font-size:20px}.split{grid-template-columns:1fr}#art{width:82%}}
+@media(max-width:780px){.links{display:none}nav{height:66px}.hero{display:block;min-height:auto}.intro{max-width:none;text-align:center;padding:38px 0 0}.intro p{margin:auto}.actions{justify-content:center;margin-top:22px}#art{position:relative;width:112%;left:-6%;display:block;margin:-2% auto 0;max-width:600px}.cards{grid-template-columns:1fr}.card{padding:22px 46px 22px 97px;min-height:122px;justify-content:center}.card svg{width:73px;position:absolute;left:18px;top:50%;transform:translateY(-50%);margin:0}.card em{right:12px;width:28px;height:28px;font-size:16px}.card span{font-size:14px;margin-top:6px}.section{margin:33px 0 20px}.section p{font-size:15px}article{padding:21px}article h2{font-size:24px}.log{padding:17px}.bar{gap:4px}.brand{font-size:20px}#ask{padding:9px 14px}.row{flex-wrap:wrap}h1{font-size:clamp(45px,11vw,65px)}small{font-size:11px}.intro p{font-size:16px}.actions a{gap:6px}}
+@media(max-width:380px){.actions a{font-size:13px;padding:10px}.card{padding-left:75px}.card svg{width:55px}.brand{font-size:18px}}
+[hidden]{display:none!important}
+.cards{grid-template-columns:repeat(4,minmax(0,1fr));gap:15px}
+.card:nth-child(4){background:linear-gradient(135deg,#fff6ec,#ffe2d1)}
+.card strong{font-size:21px}
+#profile{width:min(540px,95%)}#profile form,#profile label{display:block;border:0;padding:0}
+#profile label{font-size:14px;font-weight:600;margin:14px 0}
+#profile select,#profile input{display:block;width:100%;margin-top:5px;font-weight:400}
+#profile .primary{width:100%}#profile p,.hint{font-size:14px}
+#dashboard{margin:30px 0;background:linear-gradient(120deg,#f5f9ff,#e4edff);padding:clamp(22px,4vw,48px);border-radius:30px}
+#dashboard h1{font-size:clamp(35px,4vw,58px);overflow-wrap:anywhere}
+#dashboard p{max-width:660px}
+#dashboard progress{width:100%;accent-color:var(--blue);height:12px}
+#dashboard .stats{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:25px 0}
+#dashboard .stats div{background:white;padding:18px 22px;border-radius:18px}
+#dashboard .primary{display:inline-flex}
+#customize{margin-top:14px;color:#154eac;background:transparent;border:none;padding:0}
+#tune{width:100%;padding:0;accent-color:var(--blue)}
+#sandbox{margin:20px 0;padding:18px;background:#f4f7fc;border-radius:18px}
+#sandbox label{border:0;display:block;padding:0}
+#sandbox output{display:block;font-size:15px;color:#244e96}
+#sandbox input[type=number]{width:110px;margin:8px}
+#chat small{letter-spacing:.6px}
+@media(max-width:1050px){.cards{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:780px){.cards,#dashboard .stats{grid-template-columns:1fr}#dashboard .stats{gap:10px}.intro{padding-top:28px}#dashboard .row{gap:5px}}
+
+.bar{grid-template-columns:95px 1fr 78px}.bar span{min-width:20px}#history p{white-space:pre-wrap}@media(max-width:480px){.bar{grid-template-columns:82px 1fr 70px;font-size:12px}.log{padding:13px}}#views{display:flex;background:#f0f3f8;border-radius:19px;padding:4px;gap:3px;flex-wrap:wrap}
+#views button{border:0;background:transparent;color:#505970;padding:10px 15px}
+#views button[aria-pressed=true]{color:var(--ink);background:white;box-shadow:0 2px 8px #12274514}
+#career{box-shadow:0 10px 45px #16336308}
+#career .row{flex-wrap:wrap}#careerName{margin:0}
+#careerBody{margin-top:25px;overflow-wrap:anywhere}
+#careerBody details{margin-top:24px;padding-bottom:0;font-size:14px}
+#careerBody summary{margin-bottom:10px;color:#434f60}
+#careerBody .primary{display:inline-flex}
+.overview,.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.overview{align-items:center}.lead{color:var(--ink);font-size:21px;letter-spacing:-.4px;line-height:1.4}
+.idea{padding:26px;background:linear-gradient(135deg,#f3f7ff,#e9f2ff);border-radius:22px}.idea h3{margin-top:10px}.idea p{margin-bottom:0}
+.pair{align-items:start;padding:10px 0}.pair select{max-width:100%;width:100%;font-weight:600}.pair strong{align-self:center}
+.comparison,.resource{border-top:1px solid var(--edge);padding:14px 0}.comparison .pair{padding-bottom:0}
+.resource{display:flex;gap:20px}.resource b{color:#647089}
+.milestone{padding-bottom:22px}.milestone label{font-size:19px;font-weight:600;padding-bottom:0}.milestone p,.milestone a{margin:8px 0 8px 38px}.milestone a{display:inline-block}
+#explore .row{flex-wrap:wrap}#branchSelect{font-weight:600}
+.stamp{font-size:13px;color:#5c687c;margin:18px 0 0}
+@media(max-width:780px){.overview{grid-template-columns:1fr;gap:8px}#views{display:grid;grid-template-columns:1fr 1fr;width:100%}#views button{padding:10px 4px}.pair{gap:13px;font-size:14px}.pair button,.pair select{font-size:13px;padding:10px 5px}.lead{font-size:18px}.idea{padding:17px}.milestone p,.milestone a{margin-left:0}.milestone label{font-size:17px}}
+#placement .row,.filterbar,#placementTabs{flex-wrap:wrap}
+#placementTabs,.filterbar{display:flex;gap:8px;margin:20px 0}
+#placementTabs button{border-radius:26px;background:#f3f6fb;border:0}
+#placementTabs [aria-pressed=true]{background:#182b47;color:white}
+.filterbar input{flex:1;min-width:0}
+.meta{font-size:13px;color:#5a687e;margin-bottom:14px}
+#records summary{display:grid;grid-template-columns:1.35fr .8fr 1fr 18px;gap:14px;align-items:center}
+#records summary:after{content:'+';font-size:21px;color:#1660df}
+#records details[open] summary:after{content:'−'}
+#records summary::-webkit-details-marker{display:none}
+.roleName{display:block;font-weight:400;font-size:14px;color:#57667a}
+.pill{border-radius:22px;padding:6px 11px;justify-self:start;font-size:13px;color:#865309;background:#fff2d8}
+[data-mark="+"]{color:#06624a;background:#e1f7ed}
+[data-mark="-"]{color:#8b3e45;background:#feedef}
+.driveInfo,#moneyNote,#report{padding:23px;border-radius:18px;background:#f2f6fe;margin:18px 0}
+.driveInfo{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.driveInfo p,#report p{margin-top:5px}
+#moneyNote label{flex-wrap:wrap}#annual{width:180px}
+#jd{width:100%;border:1px solid #becde2;border-radius:16px;padding:16px;font:inherit;resize:vertical;margin-bottom:10px}
+#report:empty{display:none}#report{white-space:pre-wrap;overflow-wrap:anywhere}
+#reader label{border:0}#reader input:checked+span{text-decoration:none}
+@media(max-width:720px){
+ #placement{padding:18px}#placementTabs{gap:4px}#placementTabs button{padding:10px;font-size:13px}
+ #records summary{grid-template-columns:1fr auto;gap:7px}#records .pay{grid-row:2;grid-column:1}#records summary:after{grid-area:2/2;justify-self:end}
+ .filterbar,.driveInfo{display:grid;grid-template-columns:1fr}.driveInfo,#moneyNote,#report{padding:15px}.pill{font-size:12px;padding:6px}
+}
+
+nav{position:sticky;top:0;background:#fffffffa;z-index:5;box-shadow:0 0 0 100vmax #fffffffa;clip-path:inset(0 -100vmax -1px)}
+[id]{scroll-margin-top:95px}
+.links{gap:22px}
+.links a[aria-current]{color:var(--blue)}
+#route{display:flex;align-items:center;gap:8px;margin:16px 0;flex-wrap:wrap}
+#route a{display:inline-flex;align-items:center;gap:8px;font-size:14px;background:#ffffffa8;padding:8px 13px;border-radius:20px;color:#344664}
+#route a[aria-current]{background:#152745;color:white}
+#route a b{font-size:12px}
+#dashboard .stats{margin:18px 0}
+#dashboard .actions{margin:20px 0 0}
+#dashboard #welcome{margin:12px 0}
+.follow{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;margin:22px 0 0;border-top:1px solid var(--edge);padding-top:20px}
+.follow a.primary,#plan .follow a{display:inline-flex;margin:0}
+.follow p{margin:0;font-size:15px;flex:1 1 210px}
+#savedList button{margin:4px 6px 0 0}
+#savedList{margin-top:15px}
+#profile .erase{font-size:13px;color:#99344b;border:0;padding:6px}
+#chatLinks{display:flex;flex-wrap:wrap;gap:16px;margin:15px 0;font-size:14px}
+#profile select{max-width:100%}
+#dashboard p{overflow-wrap:anywhere}
+#dashboard progress{appearance:none;height:7px;border:none;border-radius:20px;background:#e9eef6}
+progress::-webkit-progress-bar{background:#e9eef6;border-radius:20px}
+progress::-webkit-progress-value{background:#1664eb;border-radius:20px}
+@media(max-width:960px){nav{flex-wrap:wrap;height:auto;gap:4px;padding:10px 0 7px}.links{order:3;width:100%;display:flex;justify-content:space-between;gap:3px}.links a{font-size:13px;padding:6px 0}.links #navMap{display:none}[id]{scroll-margin-top:114px}}
+@media(max-width:500px){#route a{font-size:13px;padding:7px 10px}#route{display:grid;grid-template-columns:1fr 1fr}.follow a.primary{width:100%}.links a{font-size:12px}#dashboard .stats div{padding:10px 14px}#dashboard .stats strong{font-size:14px}#dashboard #welcome{font-size:33px}}
+</style>
+<nav aria-label="Main">
+<a class="brand" href="#"><svg width="34" height="31" viewBox="0 0 34 31" fill="none" aria-hidden="true"><path d="M2 27Q15 -17 32 27M9 27Q17 1 25 27" stroke="#135ff0" stroke-width="4"/></svg>TechBridge</a>
+<div class="links"><a href="#" id="homeLink">Home</a><a href="#explore">Explore</a><a href="#lab">Trial</a><a href="#plan">Plan</a><a id="navMap" href="#career" data-map>Roadmap</a><a href="#placement">Placements</a></div>
+<button id="ask"><svg width="18" height="18" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M8 2Q8 10 16 11Q8 12 8 20Q7 12 0 11Q7 10 8 2M16 0Q16 4 20 5Q16 5 16 9Q15 5 12 5Q15 4 16 0"/></svg>Ask Bridge</button>
+</nav>
+<header><div class="hero">
+<div class="intro">
+<small>ENGINEERING STUDENTS · INDIA</small>
+<h1>Find your path<br>into <span>tech.</span></h1>
+<p>Explore four tech careers through projects in Mechanical, Civil or Electrical engineering.</p>
+<div class="actions"><button class="primary" id="start">Build my plan →</button><a class="ghost" href="#explore">Explore careers</a></div>
+</div>
+<svg id="art" viewBox="0 0 800 520" aria-hidden="true" fill="none">
+<defs>
+<linearGradient id="deck" x1="0" y1="0" x2=".4" y2="1"><stop stop-color="#002ab1"/><stop offset=".35" stop-color="#1568fc"/><stop offset=".65" stop-color="#89caff"/><stop offset="1" stop-color="#effaff"/></linearGradient>
+<linearGradient id="edge"><stop stop-color="#afdaff"/><stop offset=".27" stop-color="#0071fa"/><stop offset=".54" stop-color="#0034bb"/><stop offset="1" stop-color="#3daaff"/></linearGradient>
+<radialGradient id="shade"><stop stop-color="#4784e7" stop-opacity=".32"/><stop offset="1" stop-color="#4784e7" stop-opacity="0"/></radialGradient>
+</defs>
+<ellipse cx="427" cy="453" rx="378" ry="48" fill="url(#shade)"/>
+<g id="ribbon"></g><g id="bits"></g>
+</svg>
+</div></header>
+<main><dialog id="profile" aria-labelledby="setupTitle">
+<div class="row"><h2 id="setupTitle">Make it yours.</h2><button type="button" id="dismiss" aria-label="Close">✕</button></div>
+<p>Choose a starting point. You can change it anytime.</p>
+<form id="setup">
+<label>First name (optional)<input id="firstName" maxlength="32" placeholder="Your name"></label>
+<label>Engineering branch<select id="branch"><option>Mechanical</option><option>Civil</option><option>Electrical</option></select></label>
+<label>Semester<select id="semester"></select></label>
+<label>Which career would you like to try?<select id="goal"></select></label>
+<label>Time this week<select id="hours"><option value="1">1 hour</option><option value="3">3 hours</option><option value="5">5 hours</option></select></label>
+<button class="primary">Open my dashboard →</button>
+<p>Saved in this browser. No account needed.</p><button class="erase" id="erase" type="button">Clear my data on this device</button>
+</form></dialog>
+<section id="dashboard" hidden>
+<div class="row"><small id="badge"></small><button id="edit">Edit profile</button></div>
+<h1 id="welcome"></h1>
+<div class="stats">
+<div><strong id="finished"></strong><progress aria-label="Simulations completed" max="4" id="trialProgress"></progress></div>
+<div><strong id="weekly"></strong><progress aria-label="Plan progress" id="taskProgress"></progress></div>
+</div>
+<div id="route" aria-label="Your learning journey"></div><small id="focus"></small><h3 id="nextTitle"></h3><p id="nextText"></p>
+<div class="actions"><a id="continue" class="primary"></a><a id="seeMap" href="#career">View roadmap ↓</a><a href="#explore">Switch career ↓</a></div>
+<div id="savedList"></div>
+</section>
+
+<div class="section" id="explore"><div class="row"><h2>Career explorer</h2><select id="branchSelect" aria-label="Engineering branch"><option>Mechanical</option><option>Civil</option><option>Electrical</option></select></div><p>Pick a role to see the work, compare paths or start a project.</p></div>
+<div class="cards" id="choices"></div>
+<article id="career">
+<div class="row"><h2 id="careerName"></h2><div id="views" role="group" aria-label="Career details"><button>Overview</button><button>Roadmap</button><button>Resources</button><button>Compare</button></div></div>
+<div id="careerBody"></div>
+<p class="stamp">Sources reviewed 20 December 2026 · Projects and plans are TechBridge suggestions. <a href="#placement">Check placement rules ↓</a></p>
+</article>
+<article id="lab">
+<div class="split">
+<div class="log"><small id="logLabel"></small>
+<h2 id="scenario"></h2>
+<div class="bar">Lathe<span><i style="width:60%"></i></span>18 min</div>
+<div class="bar">Drill<span><i style="width:100%"></i></span>30 min</div>
+<div class="bar">Lathe<span><i style="width:50%"></i></span>15 min</div>
+<div class="bar">Drill<span><i style="width:6.67%"></i></span>2 min</div>
+</div>
+<div><small id="role"></small><div id="sandbox"></div><h3 id="prompt"></h3><div id="answers" class="options"></div>
+<div aria-live="polite" id="feedback"></div>
+<div id="reflect" hidden>Would you try more of this?
+<div class="options"><button>Yes</button><button>Maybe</button><button>Skip for now</button></div></div>
+</div></div>
+<p id="ratings"></p>
+<div class="follow"><p id="trialTip"></p><a href="#plan" id="trialNext" class="primary">Open my weekly plan →</a></div>
+</article>
+<article id="plan"><div class="row"><h2>My weekly plan</h2><select aria-label="Time available this week" id="time"><option value="1">1 hour this week</option><option value="3" selected>3 hours this week</option><option value="5">5 hours this week</option></select></div><div id="steps"></div><div class="follow"><p id="planTip"></p><a href="#career" data-map class="primary" id="planNext">Open roadmap →</a></div></article>
+<article id="placement">
+<div class="row"><div><small>INDIA · RECRUITMENT ARCHIVE</small><h2>Placement Reality Centre</h2></div>
+<select id="placementBranch" aria-label="Check placement rules for"><option>Mechanical</option><option>Civil</option><option>Electrical</option></select></div>
+<p>Compare past drives or check a new job description. A branch match is only one part of eligibility.</p>
+<div id="placementTabs"><button aria-pressed="true">Eligibility</button><button id="payTab" aria-pressed="false">Pay</button><button id="analyseTab" aria-pressed="false">Analyse a JD</button></div>
+<section id="archive">
+<div class="filterbar"><input type="search" id="findDrive" placeholder="Company, role or location" aria-label="Search recruitment notices">
+<select id="rule" aria-label="Branch rule"><option value="all">All branch rules</option><option value="+">Branch listed</option><option value="?">Check wording</option><option value="-">Outside list</option></select></div>
+<div id="moneyNote" hidden><h3>Read the offer in two parts.</h3><p>LPA means lakh rupees per year. CTC can include variable pay and benefits. Ask for the fixed component and deductions before estimating take-home pay. An internship stipend is separate from a possible full-time offer.</p>
+<label>Fixed annual pay in ₹ <input id="annual" type="number" min="0" step="1" placeholder="e.g. 480000"></label><output id="monthly" for="annual">Enter fixed pay to estimate monthly gross before deductions.</output></div>
+<div class="row meta"><span id="driveCount" aria-live="polite"></span><span>Reviewed 20 Dec 2026 · No live vacancies</span></div>
+<div id="records"></div>
+<p class="hint">These are selected offers, not salary averages. Open a row for its original source. Check new hiring rules with your placement cell. <a href="https://placement.ietlucknow.ac.in/recruiters/procedure/">How campus shortlisting works ↗</a></p>
+</section>
+<section id="reader" hidden>
+<label for="jd">Job description</label>
+<textarea rows="7" id="jd" maxlength="6500" placeholder="Paste a public notice here. Keep one requirement per line. Remove contact details and private information."></textarea>
+<div class="row"><button id="example">Load example</button><button id="clearJD">Clear</button></div>
+<label><input type="checkbox" id="sendAI" disabled>Use AI for this review</label>
+<p class="hint" id="connection">Local scan available. Live AI requires Launch.cmd and a configured API key.</p>
+<button class="primary" id="review">Review description</button>
+<div id="report" aria-live="polite"></div>
+</section>
+<div class="follow"><p id="prepTip"></p><a href="#career" data-map>Practise these skills →</a><a id="backHome" href="#">Back to top ↑</a></div>
+</article>
+
+<footer id="note">Progress saves in this browser. Time estimates are suggestions. Learning links open online.</footer>
+</main>
+<dialog id="chat" aria-label="Ask Bridge"><div class="row"><h2>Ask Bridge</h2><button id="closeChat" aria-label="Close">✕</button></div>
+<small id="mode"></small>
+<div id="history" aria-live="polite"></div>
+<div id="quick"><button>Where do I start?</button><button>Am I eligible?</button><button>Salary?</button></div>
+<div id="chatLinks"><a href="#lab">Trial</a><a href="#plan">My plan</a><a href="#career" data-map>Roadmap</a><a href="#placement">Placements</a></div><form id="chatForm"><input aria-label="Your question" placeholder="Ask about this path…" required maxlength="850"><button class="primary">Send</button></form></dialog>
+<script id="logic">
+const paths=[
+{title:'Data analytics',interest:'Find patterns in machine downtime and explain what went wrong.',project:'Investigate workshop downtime',why:'Try this if you enjoy spotting patterns in lab readings. You can start with a spreadsheet and no coding.',tasks:['Download the workshop data below and open it in a spreadsheet. Add a fictional cause to each row.','Sum the minutes for each machine. Which machine lost the most time?','Make a bar chart and write one observation supported by the numbers.','Group minutes by reason. Does the most frequent problem cost the most time?','Add a fifth record and check your totals by hand. Write a short recommendation.'],link:'https://support.google.com/docs/answer/63824?hl=en',source:'Google Sheets · Create a chart'},
+{title:'Web development',interest:'Build a tool your classmates can use during a lab session.',project:'Build a downtime converter',why:'Try this if you like designing interfaces and seeing an immediate result. Use a text editor and a browser.',tasks:['Save a file called converter.html with a heading, a number input labelled minutes and an output labelled hours. Open it in a browser.','Add a button and use JavaScript to divide the input by 60 and display hours.','Test 0, 15 and 30 minutes. Check for 0, 0.25 and 0.5 hours.','Add a clear button and a helpful message for blank inputs.','Make the converter work in both directions and test it on a narrow screen.'],link:'https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Your_first_website',source:'MDN · Your first website'},
+{title:'Engineering automation',interest:'Use Python to automate repetitive mechanical calculations.',project:'Automate the downtime report',why:'Try this if you want to keep working with machines while learning programming. Use Python to find long stops in a workshop log.',tasks:['In Python try print(15 >= 15). Change the first number to 2. Predict each result before running it.','Store the four durations in a list and loop over them. Print only stops of 15 minutes or more.','Count the flagged stops. Expect three.','Put the rule in a function and test it with 14, 15 and 16 minutes.','Add machine names and print the total flagged minutes per machine.'],link:'https://docs.python.org/3/tutorial/introduction.html',source:'Python · Numbers and calculations'}
+]
+function reply(q,p,next){
+ if(/salary|package|lpa|pay|\bearn/i.test(q))return 'I have no verified salary average for this path. Open Placements → Pay for dated examples. Compare fixed annual pay separately from bonuses and total CTC. Check the role, city and experience level on each offer.'
+ if(/eligib|branch|cgpa|placement|hire|degree|mechanical|civil|electrical/i.test(q))return 'For '+p.title+', check the exact vacancy for permitted branches, graduation year, CGPA and backlog rules. For campus drives, confirm with your placement cell. Missing criteria mean eligibility is unknown.'
+ if(/start|next|learn|project|begin|roadmap|first/i.test(q))return next?'Your next step for '+p.title+' — '+next:'You completed this plan. Explain your result to a friend or try a longer plan.'
+ if(/false alarm|threshold|classification|predict/i.test(q))return "A classifier labels a case positive when its score reaches the threshold. A false alarm is a positive prediction when the actual outcome was No. Try the AI simulation at 50% and 80%."
+ if(/why|skill|fit|choose/i.test(q))return p.why
+ return 'I can help with first steps, fit, eligibility checks and salary comparisons. Try “Why choose this path?”'
+}
+</script>
+<script>
+const $=s=>document.querySelector(s),time=$('#time'),chat=$('#chat')
+let state={pick:0,hours:3,done:{},likes:{}}
+try{Object.assign(state,JSON.parse(localStorage.getItem('techbridge.v2')))}catch{}
+time.value=state.hours
+function save(){try{localStorage.setItem('techbridge.v2',JSON.stringify(state))}catch{$('#note').textContent='Storage unavailable. Progress lasts for this page session.'}}
+function current(){return paths[state.pick]}
+function tasks(){return current().tasks.slice(0,state.hours)}
+function checked(i){return state.done[oldKey(state.pick)+'-'+i]}
+const trials=[
+ ['Which machine lost more time across both stops?',['Drill','Lathe','Same total'],1,'The lathe lost 33 minutes and the drill lost 32. The longest single stop can be misleading.'],
+ ['Your web form accepts minutes and displays hours. What should it show for the 30-minute stop?',['0.30 h','30 h','0.50 h'],2,'Divide by 60. A visible unit label helps users catch errors like treating minutes as hundredths.'],
+ ['Flag stops lasting at least 15 minutes. Which Python rule includes the 15-minute stop and skips the 2-minute stop?',['minutes >= 15','minutes > 15','minutes <= 15'],0,'The equals sign includes the boundary. This rule flags 18, 30 and 15 minutes.']
+]
+const examples={
+ Mechanical:['Workshop stops','Lathe','Drill','machine','workshop','machine stoppages'],
+ Civil:['Site delays','Excavation','Paving','activity','site','construction delays'],
+ Electrical:['Lab interruptions','Circuit A','Circuit B','circuit','lab','test interruptions']
+}
+Object.assign(state,{branch:state.branch||'Mechanical',semester:state.semester||3,solved:state.solved||{}})
+const names=['Data analytics','Web development','Engineering automation','AI & machine learning']
+const $all=s=>document.querySelectorAll(s)
+$('#semester').innerHTML=Array.from({length:8},(_,i)=>'<option>'+(i+1)+'</option>').join('')
+$('#goal').innerHTML=names.map((n,i)=>'<option value="'+i+'">'+n+'</option>').join('')
+function setup(){
+ for(const k of ['branch','semester','firstName'])$('#'+k).value=state[k]||''
+ $('#goal').value=state.pick
+ $('#hours').value=state.hours
+ $('#profile').showModal()
+}
+$('#start').onclick=$('#edit').onclick=setup
+$('#dismiss').onclick=()=>$('#profile').close()
+$('#setup').onsubmit=e=>{
+ e.preventDefault()
+ Object.assign(state,{branch:$('#branch').value,firstName:$('#firstName').value.trim(),semester:+$('#semester').value,pick:+$('#goal').value,hours:+$('#hours').value,ready:true})
+ time.value=state.hours
+ $('#profile').close()
+ save();render();$('#dashboard').scrollIntoView()
+}
+function keyFor(i=state.pick){return state.branch+'-'+i}
+function oldKey(i){return state.branch==='Mechanical'?i:keyFor(i)}
+function dashboard(){
+ $('#dashboard').hidden=!state.ready
+ $('header').hidden=!!state.ready
+ $('#homeLink').textContent=state.ready?'Dashboard':'Home'
+ $('#homeLink').href=state.ready?'#dashboard':'#'
+ updateJourney()
+ if(!state.ready)return
+ $('#badge').textContent=state.branch.toUpperCase()+' · SEMESTER '+state.semester+' · '+state.hours+' H / WEEK'
+ $('#welcome').textContent=state.firstName?'Welcome, '+state.firstName+'.':'Your learning dashboard.'
+ const n=names.filter((_,i)=>state.solved[keyFor(i)]).length
+ const done=tasks().filter((_,i)=>checked(i)).length
+ $('#finished').textContent=n+' of 4 simulations solved'
+ $('#trialProgress').value=n
+ $('#weekly').textContent=done+' of '+state.hours+' project steps done'
+ $('#taskProgress').max=state.hours;$('#taskProgress').value=done
+ const trial=!state.solved[keyFor()]
+ const complete=!trial&&done===state.hours
+ $('#focus').textContent=current().title.toUpperCase()+' · '+(state.semester<=4?'EXPLORE':state.semester<=6?'BUILD A PORTFOLIO':'INTERVIEW PREP')
+ $('#nextTitle').textContent=trial?'Try the '+examples[state.branch][0].toLowerCase()+' simulation':complete?'Project complete':current().project
+ $('#nextText').textContent=trial?current().interest:complete?['Explain your result to a classmate.','Add your result and an example to your portfolio.','Practise a one-minute interview answer about the problem, method and result.'][state.semester<=4?0:state.semester<=6?1:2]:tasks().find((_,i)=>!checked(i))
+ const next=nextStage()
+ if(complete){
+  $('#nextTitle').textContent=next===2?'Next up · '+careers[state.pick].plan[nextMilestone()][0]:'Check a placement notice'
+  $('#nextText').textContent=next===2?'Your weekly project is done. Continue the roadmap with '+projects[state.branch][state.pick][0]+'.':'Compare the role requirements with your project and flag any missing skills.'
+ }
+ $('#continue').href=destinations[next]
+ $('#continue').toggleAttribute('data-map',next===2)
+ $('#continue').textContent=['Start simulation →','Continue project →','Resume roadmap →','Explore placements →'][next]
+}
+const durations=[18,30,15,2]
+function adapt(){
+ const [title,a,b,unit,place,topic]=examples[state.branch]
+ 
+ syncCentre()
+ $('#scenario').textContent=title
+ $all('.bar').forEach((el,i)=>el.firstChild.textContent=i%2?b:a)
+ $('#logLabel').textContent=place.toUpperCase()+' LOG · FICTIONAL DATA'
+ paths[0].interest='Compare '+topic+' and find where the most time was lost.'
+ paths[0].project='Investigate '+topic
+ paths[0].tasks[0]='Open the CSV below in a spreadsheet. Add a fictional cause to each row.'
+ paths[0].tasks[1]='Sum the minutes by '+unit+'. Which '+unit+' lost the most time?'
+ paths[0].why='Compare total minutes lost for '+a+' and '+b+' using a spreadsheet.'
+ paths[1].interest='Build a time converter for '+place+' reports.'
+ paths[1].project='Build a '+place+' time converter'
+ paths[2].interest='Use Python to flag long '+topic+'.'
+ paths[2].why='Write a rule that checks each row in the '+place+' log automatically.'
+ paths[2].project='Automate the '+place+' report'
+ paths[2].tasks[4]='Group flagged minutes by '+unit+' and print each total.'
+ paths[3]={title:names[3],interest:'Test a prediction model for '+topic+'.',project:'Evaluate a '+place+' classifier',why:'A model estimates the chance of a repeat delay. Explore false alarms and missed delays with simulated scores.',tasks:[
+ 'Copy the four model scores and actual outcomes into a table. Predict a repeat when the score is at least 50%.',
+ 'Compare each prediction with the actual outcome. Count false alarms and misses.',
+ 'Try 30%, 50% and 80%. Record how each threshold changes the errors.',
+ 'Explain which kind of error matters more in this fictional '+place+' example.',
+ 'Describe what new data you would need before trusting the model. Four examples cannot validate it.'
+ ],link:'https://developers.google.com/machine-learning/crash-course/classification/thresholding',source:'Google · Classification thresholds'}
+ trials[0]=['Which '+unit+' lost more time across both events?',[b,a,'Same total'],1,a+' lost 33 minutes and '+b+' lost 32. A single long delay can be misleading.']
+ trials[3]=['At a 50% threshold, how many false alarms does the model make?',['None','One','Two'],1,'The 65% prediction is positive, but no delay recurred. That is one false alarm.']
+ sandbox()
+}
+function sandbox(){
+ const box=$('#sandbox')
+ const [title,a,b]=examples[state.branch]
+ const i=state.pick
+ const ml=i===3
+ const web=i===1
+ const scores=[90,65,45,10],truth=[true,false,true,false]
+ box.innerHTML='<label for="tune">'+['Group lost minutes by','Preview your converter · minutes','Flag delays at or above','Predict a repeat at or above'][i]+'</label>'+
+ (i===0?'<select id="tune"><option>First pair</option><option>Second pair</option><option>All four events</option></select>':
+ web?'<input type="number" id="tune" min="0" max="1440" value="15">':
+ '<input id="tune" type="range" min="0" max="'+(ml?100:30)+'" value="'+(ml?50:15)+'">')+
+ '<output for="tune"></output>'
+ const control=$('#tune')
+ function update(){
+  const v=+control.value
+  const out=$('#sandbox output')
+  if(i===0){
+   const k=control.selectedIndex
+   out.textContent=a+' · '+[18,15,33][k]+' min   /   '+b+' · '+[30,2,32][k]+' min'
+  }else if(web)out.textContent=control.value===''||!control.validity.valid?'Enter 0–1440 whole minutes.':(v/60).toFixed(2)+' hours'
+  else if(!ml)out.textContent=v+' min · Flagged events: '+(durations.filter(t=>t>=v).join(', ')||'none')
+  else{
+   const misses=scores.filter((s,j)=>s<v&&truth[j]).length
+   const alarms=scores.filter((s,j)=>s>=v&&!truth[j]).length
+   out.textContent=v+'% · '+alarms+' false alarms · '+misses+' missed repeats'
+  }
+ }
+ control.oninput=update;update()
+ if(ml){
+  $('#scenario').textContent='Repeat delay model'
+  $('#logLabel').textContent='SIMULATED SCORES · ACTUAL REPEAT'
+  $all('.bar').forEach((el,j)=>{el.firstChild.textContent=(j%2?b:a)+' '+(j<2?'1':'2');el.querySelector('i').style.width=scores[j]+'%';el.lastChild.textContent=scores[j]+'% · '+(truth[j]?'Yes':'No')})
+  box.insertAdjacentHTML('beforeend','<p class="hint">A false alarm means the model predicted a repeat that never happened. The scores are fictional. Move the slider to compare mistakes.</p>')
+ }else $all('.bar').forEach((el,j)=>{el.querySelector('i').style.width=durations[j]/30*100+'%';el.lastChild.textContent=durations[j]+' min'})
+}
+
+function lab(){
+ const i=state.pick
+ const [q,options,key,reason]=trials[i]
+ $('#role').textContent='QUICK TRIAL · '+current().title.toUpperCase()
+ $('#prompt').textContent=q
+ $('#reflect').hidden=true
+ $('#feedback').textContent=''
+ $('#answers').replaceChildren()
+ options.forEach((label,k)=>{
+   const btn=document.createElement('button')
+   btn.textContent=label
+   btn.onclick=()=>{
+    document.querySelectorAll('#answers button').forEach(b=>b.setAttribute('aria-pressed',b===btn))
+    $('#feedback').textContent=k===key?'Correct. '+reason:'Try again. '+['Add both events in each group.','An hour has 60 minutes.','Test the rule with exactly 15 minutes and then 2.','Count predictions at or above 50% with an actual No.'][i]
+    $('#reflect').hidden=k!==key
+    if(k===key){state.solved[keyFor()]=true;save();dashboard()}
+   }
+   $('#answers').append(btn)
+ })
+ function ratings(){
+   $('#ratings').textContent=paths.map((p,k)=>state.likes[oldKey(k)]?p.title+' — '+state.likes[oldKey(k)]:'').filter(Boolean).join('   ·   ')
+   document.querySelectorAll('#reflect button').forEach(btn=>btn.setAttribute('aria-pressed',state.likes[oldKey(i)]===btn.textContent))
+ }
+ document.querySelectorAll('#reflect button').forEach(btn=>btn.onclick=()=>{
+  state.likes[oldKey(i)]=btn.textContent
+  save()
+  ratings();dashboard()
+ })
+ ratings()
+}
+const library={
+  "analytics": [
+    "Microsoft Learn · Analyst responsibilities",
+    "https://learn.microsoft.com/en-us/training/career-paths/data-analyst"
+  ],
+  "indiaData": [
+    "India NQR · Data Analysis Associate (PDF)",
+    "https://nqr.gov.in/sites/default/files/QF_Data%20Analysis%20Associate.pdf#page=3"
+  ],
+  "indiaWeb": [
+    "India NQR · Certified Web Developer (PDF)",
+    "https://nqr.gov.in/sites/default/files/QF_Certified%20Web%20Developer.pdf#page=11"
+  ],
+  "indiaML": [
+    "India NQR · ML Engineer (PDF)",
+    "https://nqr.gov.in/sites/default/files/QP_SSC_Q8113_v2.0_AI%20Machine%20Learning%20Engineer.pdf#page=3"
+  ],
+  "ml": [
+    "Google · ML prerequisites",
+    "https://developers.google.com/machine-learning/crash-course/prereqs-and-prework"
+  ],
+  "mlcourse": [
+    "Google · ML Crash Course",
+    "https://developers.google.com/machine-learning/crash-course"
+  ],
+  "ml1": [
+    "Google · Classification thresholds",
+    "https://developers.google.com/machine-learning/crash-course/classification/thresholding"
+  ],
+  "mlmath": [
+    "Google · Precision and recall",
+    "https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall"
+  ],
+  "test": [
+    "Google · Train, validation and test sets",
+    "https://developers.google.com/machine-learning/crash-course/overfitting/dividing-datasets"
+  ],
+  "webdev": [
+    "MDN · Learn web development",
+    "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+  ],
+  "mdn1": [
+    "MDN · Your first website",
+    "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Your_first_website"
+  ],
+  "mdn2": [
+    "MDN · JavaScript and events",
+    "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting"
+  ],
+  "spread": [
+    "Google Sheets · Chart guide",
+    "https://support.google.com/docs/answer/63824?hl=en"
+  ],
+  "sql": [
+    "SQLBolt · Interactive SQL",
+    "https://sqlbolt.com/"
+  ],
+  "python": [
+    "Harvard · CS50 Python",
+    "https://cs50.harvard.edu/python/"
+  ],
+  "automation": [
+    "Al Sweigart · Automate the Boring Stuff",
+    "https://automatetheboringstuff.com/"
+  ],
+  "code": [
+    "Harvard · Unit tests",
+    "https://cs50.harvard.edu/python/weeks/5/"
+  ],
+  "csv": [
+    "Python · CSV documentation",
+    "https://docs.python.org/3/library/csv.html"
+  ]
+}
+const careers=[
+ {
+  work:'Clean records, answer a specific question and explain the result with a chart.',
+  skills:'Spreadsheets, SQL, charts',start:'Start without code. Learn SQL as your questions grow.',
+  math:'Totals, percentages and averages',trade:'You may spend more time checking missing records than designing charts.',
+  sources:['indiaData','analytics'],
+  plan:[
+   ['Define the question','Write down what one row represents and which two groups you want to compare. Label the units.','A data dictionary and one measurable question.','indiaData'],
+   ['Clean the log','Make a copy of the CSV. Add one duplicate and one blank duration. Flag both without treating a missing value as zero.','A clean table plus a note explaining each change.','analytics'],
+   ['Check your totals','Add the minutes for each group and create a bar chart. Compare each total with a manual calculation.','A labelled chart whose bars sum to 65 minutes on the original data.','spread'],
+   ['Repeat the analysis in SQL','Practise SELECT, WHERE and GROUP BY in SQLBolt. Write a query using SUM(Minutes) grouped by Event for your own table.','A query and the two expected totals, 33 and 32.','sql'],
+   ['Tell the story','Add a fifth observation that reverses the ranking. Explain why four observations cannot establish a trend.','A one-page report showing the original and updated results.','spread']
+  ]
+ },
+ {
+  work:'Turn a user need into a page, handle input and test what happens on different screens.',
+  skills:'HTML, CSS, JavaScript',start:'Build a small page first. Add interaction with JavaScript.',
+  math:'Units, ratios and basic logic',trade:'A working calculation still needs readable labels, error handling and keyboard access.',
+  sources:['indiaWeb','webdev'],
+  plan:[
+   ['Sketch the task','Identify who needs the tool. Draw the input, units, output and a helpful empty state.','A sketch that explains the task without instructions.','mdn1'],
+   ['Build the form','Make a local HTML page with a labelled number field, a button and an output. Connect each label to its control.','A working form you can navigate with Tab.','mdn1'],
+   ['Add the calculation','Listen for input changes. Convert minutes to hours and keep the displayed units visible.','A converter that shows 0.5 hours for 30 minutes.','mdn2'],
+   ['Handle mistakes','Test zero, blank input, decimals and negative values. Explain invalid input without losing the original entry.','A written list of four test results.','mdn2'],
+   ['Prepare a demo','Fit the layout to a phone. Use it with only the keyboard and record one improvement you made after testing.','A runnable page with a short usage guide.','webdev']
+  ]
+ },
+ {
+  work:'Replace a repeated reporting task with a Python script that reads files, checks inputs and exports results.',
+  skills:'Python, CSV, testing',start:'Learn variables, loops and functions before automating files.',
+  math:'Comparisons, units and boundary cases',trade:'This path covers reporting scripts. Industrial controls and hardware work require separate training.',
+  sources:['automation','csv'],
+  plan:[
+   ['Express the rule','Write examples of a long delay and a short delay. Use a comparison to include exactly 15 minutes.','Three examples for 14, 15 and 16 minutes.','python'],
+   ['Read the input','Load the event CSV using DictReader. Convert minutes to numbers and report rows with missing values.','A script that reads four valid events and flags a blank row.','csv'],
+   ['Automate the summary','Write a function that accepts a threshold. Group the qualifying minutes by event.','At 15 minutes the original file gives three flags and 63 flagged minutes.','automation'],
+   ['Protect against errors','Write tests for empty input, negative durations and a duration equal to the threshold.','Three repeatable tests with explicit expected outcomes.','code'],
+   ['Export the results','Write the summary to a separate CSV. Run twice and check that you never append duplicate results or overwrite the input.','An input file, a script, an output file and a run command.','csv']
+  ]
+ },
+ {
+  work:'Prepare examples, measure prediction errors and help deploy models that work on new data.',
+  skills:'Python, data handling, statistics',start:'Try the slider now. Study Python, NumPy and pandas before model-building exercises.',
+  math:'Algebra, vectors, probability and statistics',trade:'A good demo can hide weak predictions. You need reliable labels, a baseline and separate evaluation data.',
+  sources:['indiaML','ml'],
+  plan:[
+   ['Define a prediction','Choose what counts as a repeat and how far ahead to predict. List what is known before the event.','A target, a prediction time and one field that would leak the answer.','ml'],
+   ['Build foundations','Practise Python lists, functions and averages. Review vectors and probability. Load the score CSV and explain each column.','A notebook or script that counts two actual repeats.','python'],
+   ['Measure errors','Try 30%, 50% and 80% in the simulator. Count false alarms and missed repeats.','At 50%, identify one false alarm and one miss.','ml1'],
+   ['Compare a baseline','Compare your 50% rule with always predicting no repeat. Calculate precision and recall for the threshold rule.','Explain why both get two of four correct but miss different cases.','mlmath'],
+   ['Evaluate on unseen examples','Use a larger course exercise to practise model training. Keep test examples separate and tune on validation data.','An evaluation note with the split, baseline, error costs and limitations. The four demo rows cannot validate a model.','test']
+  ]
+ }
+]
+const projects={
+ Mechanical:[
+ ['Downtime dashboard','Compare lost minutes by machine and shift. Check whether the longest single stop also explains the highest total.'],
+ ['Workshop time tracker','Let a technician enter stops in minutes and export a shift summary in hours.'],
+ ['Maintenance log checker','Read machine records and list repeated stoppages with the original row numbers.'],
+ ['Repeat stoppage study','Predict a second stoppage next shift. Separate past service records from repairs recorded after the event.']
+ ],
+ Civil:[
+ ['Construction delay report','Compare excavation and paving delays per active day. Show why totals alone can mislead on a longer project.'],
+ ['Site diary','Build a phone form for a supervisor to log a work stage, minutes lost and a reason.'],
+ ['Daily progress summary','Combine daily activity logs, flag missing dates and report delays by work stage.'],
+ ['Schedule delay study','Predict another delay tomorrow using past site logs. Hold back future dates for testing.']
+ ],
+ Electrical:[
+ ['Interruption dashboard','Compare total interruption minutes and event counts for two lab circuits.'],
+ ['Lab session logger','Build a browser tool that records bench interruptions and calculates available lab time.'],
+ ['Test log checker','Group simulated test records by circuit and flag duplicate timestamps before summing minutes.'],
+ ['Repeat interruption study','Compare missed repeat events and false alarms for two simulated lab circuits. Keep results educational.']
+ ]
+}
+const resource=id=>'<a href="'+library[id][1]+'" target="_blank" rel="noopener">'+library[id][0]+' ↗</a>'
+let view='Overview'
+state.milestones??={}
+state.savedDrives??={}
+const destinations=['#lab','#plan','#career','#placement']
+function nextMilestone(){return careers[state.pick].plan.findIndex((_,j)=>!state.milestones[keyFor()+':'+j])}
+function nextStage(){
+ if(!state.solved[keyFor()])return 0
+ if(tasks().some((_,i)=>!checked(i)))return 1
+ return nextMilestone()!==-1?2:3
+}
+function updateJourney(){
+ const step=nextStage()
+ const total=careers[state.pick].plan.filter((_,j)=>state.milestones[keyFor()+':'+j]).length
+ $('#route').innerHTML=['Trial','Weekly plan','Roadmap '+total+'/5','Placements'].map((label,i)=>'<a href="'+destinations[i]+'" '+(step===i?'aria-current="step"':'')+(i===2?' data-map':'')+'><b>'+(i<step?'✓':i+1)+'</b>'+label+'</a>').join('')
+ $('#trialTip').textContent=state.solved[keyFor()]?'Trial solved. Use the same example in your project.':'Explore the interactive example, then answer the question.'
+ $('#trialNext').textContent=state.likes[oldKey(state.pick)]==='Skip for now'?'Try another role →':'Open my weekly plan →'
+ $('#trialNext').href=state.likes[oldKey(state.pick)]==='Skip for now'?'#explore':'#plan'
+ $('#planTip').textContent=tasks().every((_,i)=>checked(i))?'Weekly goal complete. '+total+' of 5 roadmap stages done.':'Your roadmap includes free lessons and a project for '+state.branch+' engineering.'
+ $('#prepTip').textContent=names[state.pick]+' · Look for these skills in a notice: '+careers[state.pick].skills+'.'
+ $('#backHome').href=state.ready?'#dashboard':'#'
+ $('#savedList').replaceChildren()
+ for(const d of drives){
+  if(!state.savedDrives[keyFor()+':'+d[1]+d[10]])continue
+  const b=document.createElement('button')
+  b.textContent='★ '+d[0]+' · '+d[1]
+  b.onclick=()=>{
+   $('#rule').value='all';$('#findDrive').value=d[0]
+   $('#placementTabs button').click()
+   const item=Array.from($all('#records details')).find(el=>el.querySelector('.roleName').textContent===d[1])
+   if(item){item.open=true;item.scrollIntoView()}
+  }
+  $('#savedList').append(b)
+ }
+}
+document.addEventListener('click',event=>{
+ const a=event.target.closest('a')
+ if(!a)return
+ if(a.closest('#chatLinks'))chat.close()
+ if(a.hasAttribute('data-map')){
+  view='Roadmap';explore()
+  const idx=nextMilestone()
+  if(idx>0){event.preventDefault();$all('.milestone')[idx].scrollIntoView()}
+ }
+})
+$('#erase').onclick=()=>{
+ if(!confirm('Clear this browser’s TechBridge profile, saved notices and progress for all branches?'))return
+ try{localStorage.removeItem('techbridge.v2')}catch{}
+ location.hash='';location.reload()
+}
+function explore(){
+ const i=state.pick,c=careers[i],project=projects[state.branch][i]
+ const area=$('#careerBody')
+ const stages=c.plan.map(([title,task,proof,id],n)=>{
+  const [,a,b,,place,topic]=examples[state.branch]
+  if(n===0)task='Use the '+place+' example of '+topic+' involving '+a+' and '+b+'. '+task
+  if(n===4)task+=' Apply this to your '+project[0].toLowerCase()+' project. '+project[1]
+  return [title,task,proof,id]
+ })
+ $('#careerName').textContent=names[i]
+ $('#branchSelect').value=state.branch
+ $all('#views button').forEach(b=>b.setAttribute('aria-pressed',b.textContent===view))
+ const suggest='<div class="idea"><small>'+state.branch.toUpperCase()+' · PROJECT IDEA</small><h3>'+project[0]+'</h3><p>'+project[1]+'</p></div>'
+ const rows=[['Daily work','work'],['Core skills','skills'],['Getting started','start'],['Maths to practise','math'],['What to watch for','trade']]
+ const links=x=>x.sources.map(resource).join(' · ')
+ const actions='<div class="actions"><a class="primary" href="#lab">Try simulation ↓</a><a href="#plan">This week’s plan ↓</a></div>'
+ if(view==='Overview'){
+  area.innerHTML='<div class="overview"><div><p class="lead">'+c.work+'</p><strong>'+c.skills+'</strong><p>'+c.start+' '+c.trade+'</p></div>'+suggest+'</div>'+actions+'<details><summary>Role sources and scope</summary>'+links(c)+'<p>Role descriptions summarise these sources. TechBridge suggests the projects and learning sequence. Employer rules vary by drive.</p></details>'
+ }else if(view==='Roadmap'){
+  area.innerHTML='<div class="row"><strong id="milestoneCount"></strong><button id="export">Save plan ↓</button></div><p>Suggested practice sequence. Work at your pace. Check each stage when you can show the result.</p>'+stages.map(([title,task,proof,id],j)=>'<div class="milestone"><label><input type="checkbox" '+(state.milestones[keyFor()+":"+j]?'checked':'')+'><span>'+(j+1)+'. '+title+'</span></label><p>'+task+'</p><p><b>Checkpoint</b> · '+proof+'</p>'+resource(id)+'</div>').join('')+suggest+actions
+  function update(){ $('#milestoneCount').textContent=$all('.milestone input:checked').length+' of 5 stages complete' }
+  $all('.milestone input').forEach((el,j)=>el.onchange=()=>{state.milestones[keyFor()+':'+j]=el.checked;save();update();dashboard()})
+  update()
+  area.insertAdjacentHTML('beforeend','<div class="follow"><p>Compare your project with requirements from actual past drives.</p><a class="primary" href="#placement">Check placement rules →</a></div>')
+  $('#export').onclick=()=>{
+   const file=document.createElement('a')
+   file.download=state.branch+'-'+names[i]+'.txt'
+   const lines=stages.map(([t,a,b,r],j)=>(state.milestones[keyFor()+':'+j]?'[x] ':'[ ] ')+(j+1)+'. '+t+'\n'+a+'\n'+b+'\n'+library[r][1])
+   file.href='data:text/plain;charset=utf-8,'+encodeURIComponent([state.branch+' • '+names[i],...lines,project.join('\n'),'TechBridge suggested exercises. No job guarantee.'].join('\n\n'))
+   file.click()
+  }
+ }else if(view==='Resources'){
+  const ids=[['spread','sql','analytics'],['mdn1','mdn2','webdev'],['python','csv','automation','code'],['ml','python','mlcourse','ml1','mlmath','test']][i]
+  area.innerHTML='<p>Free reading and practice links, in suggested order. Optional certificates, accounts and software have separate terms.</p>'+ids.map((id,k)=>'<div class="resource"><b>0'+(k+1)+'</b>'+resource(id)+'</div>').join('')+actions
+ }else{
+  let other=state.compare
+  if(!careers[other]||i===other)other=(i+1)%4
+  const right=careers[other]
+  area.innerHTML='<div class="pair"><strong>'+names[i]+'</strong><select id="other" aria-label="Compare with">'+names.map((n,k)=>k===i?'':'<option value="'+k+'" '+(k===other?'selected':'')+'>'+n+'</option>').join('')+'</select></div>'+
+  rows.map(([label,key])=>'<div class="comparison"><small>'+label.toUpperCase()+'</small><div class="pair"><span>'+c[key]+'</span><span>'+right[key]+'</span></div></div>').join('')+
+  '<div class="comparison"><small>'+state.branch.toUpperCase()+' PROJECTS</small><div class="pair"><span>'+project.join(' · ')+'</span><span>'+projects[state.branch][other].join(' · ')+'</span></div></div>'+
+  '<div class="pair"><a href="#lab">Try selected role ↓</a><button id="chooseOther">Switch to '+names[other]+'</button></div><details><summary>Sources for both paths</summary><div class="pair"><div>'+links(c)+'</div><div>'+links(right)+'</div></div></details>'
+  $('#other').onchange=e=>{state.compare=+e.target.value;save();explore();$('#other').focus({preventScroll:true})}
+  $('#chooseOther').onclick=()=>{state.compare=i;state.pick=other;save();render();$('#career').scrollIntoView()}
+ }
+}
+$('#views').onclick=e=>{if(e.target.tagName==='BUTTON'){view=e.target.textContent;explore()}}
+$('#seeMap').setAttribute('data-map','')
+$('#branchSelect').onchange=e=>{state.branch=e.target.value;save();render()}
+
+function render(){
+ adapt()
+ lab()
+ const p=current()
+ $('#choices').innerHTML=paths.map((x,i)=>'<button class="card" aria-pressed="'+(state.pick===i)+'">'+pictures[i]+'<strong>'+x.title+'</strong><span>'+x.interest+'</span><em>'+(state.pick===i?'✓':'↗')+'</em></button>').join('')
+ document.querySelectorAll('.card').forEach((el,i)=>el.onclick=()=>{state.pick=i;save();render();document.querySelectorAll('.card')[i].focus({preventScroll:true});$("#career").scrollIntoView()})
+ explore()
+ drawPlan()
+}
+function drawPlan(){
+ const p=current()
+ $('#steps').innerHTML='<small id="count"></small><h2>'+p.project+'</h2><p>'+p.why+'</p>'+tasks().map((t,i)=>'<label><input type="checkbox" '+(checked(i)?'checked':'')+'><span>'+t+'</span></label>').join('')+'<a target="_blank" rel="noopener" href="'+p.link+'">'+p.source+' ↗</a>'
+ document.querySelectorAll('#steps input').forEach((el,i)=>el.onchange=()=>{state.done[oldKey(state.pick)+'-'+i]=el.checked;save();count()})
+ if(state.pick===0||state.pick===3){
+  const link=document.createElement('a')
+  link.download=state.branch+(state.pick===3?'-predictions.csv':'-events.csv')
+  link.href='data:text/csv;charset=utf-8,'+encodeURIComponent('Event,Minutes,Cause\n'+durations.map((t,i)=>examples[state.branch][1+i%2]+','+t+',').join('\n'))
+  if(state.pick===3)link.href='data:text/csv;charset=utf-8,'+encodeURIComponent('Score,Repeat\n90%,Yes\n65%,No\n45%,Yes\n10%,No\n')
+  link.textContent='Download sample data ↓'
+  $('#steps').append(link)
+ }
+ count()
+}
+function count(){dashboard();$('#count').textContent=''+tasks().filter((_,i)=>checked(i)).length+' OF '+state.hours+' DONE'}
+time.onchange=()=>{state.hours=+time.value;save();drawPlan()}
+function say(msg,mine=false){const el=document.createElement('p');el.textContent=msg;if(mine)el.className='mine';$('#history').append(el);el.scrollIntoView({block:'nearest'})}
+let configured=false,thread=[],session=0,pending=false
+const localAPI=location.origin==='http://127.0.0.1:3210'
+$('#ask').onclick=async()=>{
+ const id=++session
+ thread=[];pending=true;configured=false
+ $('#chatForm button').disabled=true
+ $('#history').replaceChildren()
+ $('#chatForm').reset()
+ chat.showModal()
+ $('#mode').textContent='Checking connection…'
+ if(localAPI)try{configured=(await (await fetch('/api/status')).json()).configured}catch{configured=false}
+ if(session!==id)return
+ pending=false
+ $('#chatForm button').disabled=false
+ $('#mode').textContent=configured?'AI · Messages, branch, semester and exercise context go to OpenAI. Verify important advice.':'Offline · Prewritten guidance only'
+ say('You’re exploring '+current().title+' in '+state.branch+' engineering. Ask about your next step or placement rules.')
+}
+$('#closeChat').onclick=()=>chat.close()
+async function ask(q){
+ if(!q.trim()||pending)return
+ const id=session
+ say(q,true)
+ const next=tasks().find((_,i)=>!checked(i))
+ if(!configured)return say(reply(q,current(),next))
+ pending=true
+ $('#chatForm button').disabled=true
+ say('Thinking…')
+ const placeholder=$('#history').lastChild
+ const messages=[...thread,{role:'user',content:q}].slice(-7)
+ const context=[state.branch,'Semester '+state.semester,current().title,state.hours+' hours this week',next||'Plan finished',$('.log').innerText,$('#prompt').textContent,$('#sandbox output').textContent].join('\n')
+ try{
+  const r=await fetch('/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({messages,context}),signal:AbortSignal.timeout(40000)})
+  if(!r.ok)throw Error()
+  const data=await r.json()
+  if(id!==session)return
+  placeholder.textContent=data.answer
+  thread=[...messages,{role:'assistant',content:data.answer.slice(0,2200)}].slice(-6)
+ }catch{
+  placeholder.textContent='AI unavailable. Offline guide — '+reply(q,current(),next)
+ }finally{
+  if(id===session){pending=false;$('#chatForm button').disabled=false}
+ }
+}
+$('#chatForm').onsubmit=e=>{e.preventDefault();if(!pending){ask($('#chatForm input').value);$('#chatForm').reset()}}
+$('#quick').onclick=e=>{if(e.target.tagName==='BUTTON')ask(e.target.textContent)}
+function illustrations(){
+ const shapes=[
+ [33,58,85].map((x,i)=>{
+  const y=52-17*i
+  return '<path d="M'+(x-18)+' '+y+'l14 -6 15 6 -14 7Z" fill="#91d0ff"/><path d="M'+(x-18)+' '+y+'l15 7V87l-15 -7Z" fill="url(#paint0)"/><path d="M'+(x-3)+' '+(y+7)+'l14 -7V80l-14 7Z" fill="#1654cf"/>'
+ }).join(''),
+ '<g transform="rotate(-9 57 48)"><rect x="12" y="16" width="90" height="68" rx="11" fill="#7149d2"/><rect x="12" y="11" width="90" height="68" rx="11" fill="url(#paint1)"/><path d="M12 29H102" stroke="#fff" opacity=".5"/><path d="M21 20h1m6 0h1m6 0h1M44 44l-10 9 10 9m26 -18 10 9 -10 9M61 40l-8 25" stroke="white" stroke-linecap="round" fill="none" stroke-width="4"/></g>',
+ '<g transform="translate(57 47) rotate(10)"><g id="cog">'+Array.from({length:8},(_,i)=>'<rect x="-9" y="-43" width="18" height="21" rx="4" transform="rotate('+i*45+')" fill="#15bba5"/>').join('')+'<circle r="34" fill="url(#paint2)"/><circle r="15" fill="#e4f8f5" stroke="#0e9f90" stroke-width="4"/></g></g>'
+ ]
+ return shapes.map((shape,i)=>'<svg aria-hidden="true" viewBox="0 0 114 96"><defs><linearGradient id="paint'+i+'" x2=".4" y2="1"><stop stop-color="'+['#70caff','#cbbaff','#82f5dc'][i]+'"/><stop offset="1" stop-color="'+['#226aff','#8356ed','#00aa98'][i]+'"/></linearGradient></defs><ellipse cx="58" cy="87" rx="39" ry="5" fill="#16499a" opacity=".12"/>'+shape+'</svg>')
+}
+const pictures=illustrations()
+pictures.push('<svg aria-hidden="true" viewBox="0 0 114 96"><g stroke="#ed792c" stroke-width="3" fill="none"><path d="M15 25L55 13L98 45L55 81L15 25L55 47L15 70L55 13V81L15 70M55 47H98"/></g>'+[[15,25],[15,70],[55,13],[55,47],[55,81],[98,45]].map(([x,y])=>'<circle cx="'+x+'" cy="'+y+'" r="10" fill="#ff8939"/><circle cx="'+(x-3)+'" cy="'+(y-3)+'" r="4" fill="#ffc290"/>').join('')+'</svg>')
+function drawRibbon(){
+ let lines='',bits=''
+ // Two banks of curved strands form a bridge with a twisting deck.
+ for(let i=0;i<=95;i++){
+  const u=i/95
+  const curve='M'+(-35+u*175)+' '+(501-u*67)+' C'+(166+160*u)+' '+(487-u*80)+' '+(180+u*150)+' '+(84+u*130)+' '+(389+u*61)+' '+(84+u*130)+' S'+(584+u*15)+' '+(433-u*187)+' '+(823+55*u)+' '+(372-u*200)
+  lines+='<path d="'+curve+'" stroke="url(#edge)" stroke-width="'+(i%8===0?2:1.15)+'"/>'
+ }
+ for(let i=0;i<=74;i++){
+  const u=i/74
+  lines+='<path stroke="url(#deck)" stroke-width="1.55" d="M'+(-32+u*140)+' '+(501-24*u)+' C208 '+(478+u*20)+' 299 '+(368+u*35)+' 442 '+(272+u*144)+' S706 '+(31+u*384)+' 873 '+(68+u*219)+'"/>'
+ }
+ for(let i=0;i<37;i++){
+  let x=525+((i*83)%231),y=35+((i*47)%133),s=3+(i*7)%13
+  if(y>65+(x-525)*.55) continue
+  bits+='<rect x="'+x+'" y="'+y+'" width="'+s+'" height="'+s+'" rx="2" fill="#1671fa" opacity="'+(.16+(i%6)*.11)+'"/>'
+ }
+ $('#ribbon').innerHTML=lines
+ $('#bits').innerHTML=bits
+}
+const noticeLinks={
+  "turn101search13": "https://tpo.ecajmer.ac.in/uploads/News/1758953277718-noticenaukri.pdf#page=1",
+  "turn3search0": "https://www.tcs.com/careers/india/tcs-all-india-nqt-hiring",
+  "turn108search12": "https://hub.rgukt.ac.in/hub/notice/download/notice.upload_attach.9895528407e72920.53696567657220546563686e6f6c6f67696573202d2032392e30312e323032362e706466.pdf#page=1",
+  "turn109search12": "https://hub.rgukt.ac.in/hub/notice/download/notice.upload_attach.a7db81dc6cc39c22.53696d706c69666f7267655f526563727569746d656e745f31372e30322e323032362e706466.pdf#page=1",
+  "turn100search12": "https://hub.rgukt.ac.in/hub/default/download/notice.upload_attach.bb6d1058c44cb115.52616d6b7920496e6672615f4a444e5f32342e30322e323032362e706466.pdf#page=1",
+  "turn60search12": "https://hub.rgukt.ac.in/hub/default/download/notice.upload_attach.b501c37cc4c95c8e.56696b61742e41495f5247554b542d4261736172202d2031372e30332e323032362e706466.pdf#page=1",
+  "turn62search10": "https://hub.rgukt.ac.in/hub/tnp/download/notice.upload_attach.82e74334071cf49b.546865204c69627261727920436f6d70616e79204a444e202d2031302e31302e323032352e706466.pdf#page=1",
+  "turn60search13": "https://hub.rgukt.ac.in/hub/default/download/notice.upload_attach.bb97d18d9a01f086.506f7369646578202d204a444e202d2032302e30312e323032362e706466.pdf#page=1",
+  "turn60search14": "https://hub.rgukt.ac.in/hub/tnp/download/notice.upload_attach.aba2cef8867593d5.446174616c696e6b20536f6674776172655f4a444e5f31372e30312e323032362e706466.pdf#page=1",
+  "turn6search12": "https://hub.rgukt.ac.in/hub/notice/download/notice.upload_attach.a2c70cad4dab0d51.436f6e74656e5465727261204a44202d2031312d30392d323032352e706466.pdf#page=1",
+  "turn63search12": "https://hub.rgukt.ac.in/hub/academic/download/notice.upload_attach.b4a89b69b33eaef3.477269646c6578204a44202d31302d30372d323032352e706466.pdf#page=1"
+}
+// Historical drive records. Branch status uses Mechanical, Civil, Electrical order.
+const drives=[
+ ['Info Edge','Software Development Engineer in Test','GECA Ajmer · 27 Sep 2025','Noida','+++','BE or BTech, all branches, 2026 graduates.','Online multiple-choice and coding assessment, then technical and HR interviews in Noida. No grade cutoff specified in the notice.','₹10 LPA','Full-time salary advertised. Fixed and variable split unspecified.','₹30,000','turn101search13'],
+ ['TCS','Digital & Prime · All India NQT','TCS India · closed 20 Mar 2026','India · varies by allocation','+++','Any BE or BTech specialisation at a recognised institution, batches 2024–26. Full-time, first class within the prescribed duration.','At least 60% or equivalent across applicable academic stages. No pending backlog at selection. Up to 24 months of gaps and two years of experience. Age 18–28. Advanced test section required for these tracks.','₹7.09–7.30 LPA','Digital UG CTC. Prime UG CTC ₹9.09–9.30 LPA. Both figures cover the 0–1 year band. Actual pay varies with experience and location.','','turn3search0'],
+ ['Sieger Technologies','Graduate Engineer Trainee · Batteries','RGUKT Basar · 29 Jan 2026','Hyderabad · confirm final posting','+-+','Mechanical and Electrical, class of 2026. Minimum 6.5 CGPA.','Operations and R&D. Written test, two technical rounds and HR. Internship lasts four to six months.','₹3.2 LPA','Post-internship CTC depends on performance.','₹15,000','turn108search12'],
+ ['Simpliforge','Onsite QC · 3D concrete printing','RGUKT Basar · 17 Feb 2026','Remote sites across India','-+-','Civil or Construction Technology BE/BTech. The notice restricted this role to male applicants and required at least two years of service.','Materials testing, print inspection and quality logs. Immediate start. Freshers considered. Confirm site conditions and service terms.','₹3–3.5 LPA','Full-time CTC. No fixed-pay split listed.','','turn109search12'],
+ ['Simpliforge','IT & Digital Support Executive','RGUKT Basar · 17 Feb 2026','Work location unspecified','???','CS, IT or a related field. None of the three core branches is explicitly named. Ask which degrees count.','Website updates, IT support and portal administration. Freshers considered. Immediate joining and strong documentation skills requested.','₹3.3 LPA','Full-time CTC. No fixed-pay split listed.','','turn109search12'],
+ ['The Library Company','AI-focused software internship','RGUKT Basar · 9 Oct 2025','Hyderabad · in office','+++','All branches subject to the separate job requirements. Two internship vacancies.','Three to six months. Aptitude, data structures, algorithms and problem solving followed by an advanced assessment.','₹3.6–6 LPA','CTC only after conversion, based on skills and experience. Monthly stipend depends on performance.','₹10,000–15,000','turn62search10'],
+ ['Ramky Infrastructure','Graduate Engineer Trainee · Infrastructure','RGUKT Basar · 19 Feb 2026','Hyderabad, Mumbai or Bengaluru','+++','Civil, Mechanical and Electrical. Class of 2026, CGPA of at least 7.0.','One year of training. CV shortlist, technical and aptitude test, technical interview and personal interview.','₹3 LPA','Annual CTC. This is a core engineering comparison.','','turn100search12'],
+ ['POSIDEX','Associate Software Engineer · Four tracks','RGUKT Basar · 20 Jan 2026','Hyderabad · possible client assignments','---','CSE, IT or ECE only for 2026. ECE is distinct from Electrical.','90% in grades 10 and 12, 80% cumulative BTech criterion and no active backlogs. Written and interview rounds. Two-year service agreement with a stated ₹3 lakh early exit bond.','₹6 LPA','Full-time CTC after successful six-month apprenticeship and assessment.','₹30,000','turn60search13'],
+ ['Datalink Software','Software Engineer or AI/ML Engineer','RGUKT Basar · 17 Jan 2026','Posting unspecified','???','Standard list covers CSE, IT, AI/ML and Data Science. Exceptional applicants from other branches could contact the placement office separately.','Class of 2026. Functional skills and interviews. Check the three-year bond for ₹3 lakh before accepting.','₹6–8 LPA','Advertised package. Fixed component unspecified.','','turn60search14'],
+ ['ContenTerra','Associate Software Developer intern','RGUKT Basar · 11 Sep 2025','Posting unspecified','???','Class of 2026. CSE only conflicts with another line that says area of study is unrestricted. Clarification required.','Programming and web application basics. Six-month internship with a potential transition to full-time work.','₹4.5–6 LPA','Post-internship CTC varies by performance.','₹15,000','turn6search12'],
+ ['Gridlex','Software Engineer','RGUKT Basar · 10 Jul 2025','Posting unspecified','+??','Mechanical explicitly listed for the 2026 batch. CE and EEE appear in the notice. Confirm exact degree equivalence for Civil or Electrical before treating either as a match.','Check the separate job descriptions for the two offers. The announcement does not detail screening rounds.','₹4.2 LPA','One CTC option. A second option lists ₹6–8 LPA. Confirm which job description applies.','','turn63search12'],
+ ['VIKAT.AI','Trainee / Associate Software Engineer','RGUKT Basar · 17 Mar 2026','Hyderabad','---','CSE and ECE only, class of 2026. Minimum 7.5 CGPA.','Written aptitude and technical assessment, technical interview and personal interview. Three to six months of training and a two-year agreement.','₹4–4.5 LPA','CTC with no take-home breakdown.','','turn60search12']
+]
+const statuses={'+':'Branch listed','-':'Outside list','?':'Check wording'}
+const placementBranch=$('#placementBranch')
+function statusOf(d){return d[4][placementBranch.selectedIndex]}
+function drawDrives(){
+ const salary=$('#payTab').getAttribute('aria-pressed')==='true'
+ const list=drives.filter(d=>($('#rule').value==='all'||statusOf(d)===$('#rule').value)&&[d[0],d[1],d[3]].join(' ').toLowerCase().includes($('#findDrive').value.trim().toLowerCase()))
+ $('#driveCount').textContent=list.length+' of '+drives.length+' archived roles'
+ $('#moneyNote').hidden=!salary
+ $('#records').innerHTML=list.map(d=>{
+  const [company,role,date,city,,branches,criteria,pay,kind,stipend,id]=d
+  const mark=statusOf(d)
+  return '<details><summary><span><strong>'+company+'</strong><span class="roleName">'+role+'</span></span><span class="pill" data-mark="'+mark+'">'+statuses[mark]+'</span><span class="pay">'+pay+'<span class="roleName">'+(salary&&stipend?stipend+' / month stipend':'Annual offer · see terms')+'</span></span></summary>'+
+   (salary?'<p>'+kind+'</p>':'')+'<div class="driveInfo"><div><b>Branch & batch</b><p>'+branches+'</p><b>Hiring requirements</b><p>'+criteria+'</p></div><div><b>Compensation</b><p>'+pay+' · '+kind+'</p><p>'+(stipend?stipend+' monthly stipend.':'No stipend stated here.')+'</p><b>Source & location</b><p>'+city+'<br>'+date+'</p><a target="_blank" rel="noopener" href="'+noticeLinks[id]+'">Read original notice ↗</a><p><button class="saveDrive">Save to dashboard</button></p></div></div></details>'
+ }).join('')||'<p>No matching drives. Clear the search or change the branch filter.</p>'
+ $all('.saveDrive').forEach((b,i)=>{
+  const id=keyFor()+':'+list[i][1]+list[i][10]
+  function refresh(){
+   b.textContent=state.savedDrives[id]?'★ Saved · Remove':'Save to dashboard'
+   b.setAttribute('aria-pressed',!!state.savedDrives[id])
+  }
+  refresh()
+  b.onclick=()=>{
+   state.savedDrives[id]=!state.savedDrives[id]
+   state.ready=true;save();refresh();dashboard()
+  }
+ })
+}
+function syncCentre(){
+ if(placementBranch.value!==state.branch){placementBranch.value=state.branch;resetAnalysis()}
+ drawDrives()
+}
+placementBranch.onchange=()=>{state.branch=placementBranch.value;save();render()}
+$('#findDrive').oninput=$('#rule').onchange=drawDrives
+$('#placementTabs').onclick=e=>{
+ if(e.target.tagName!=='BUTTON')return
+ $all('#placementTabs button').forEach(b=>b.setAttribute('aria-pressed',b===e.target))
+ $('#archive').hidden=e.target.id==='analyseTab'
+ $('#reader').hidden=!$('#archive').hidden
+ drawDrives()
+}
+const topics=['Branch and degree','Batch and experience','Marks and backlogs','Skills and selection','Pay and conditions','Location and deadline']
+const patterns=[/branch|degree|speciali[sz]|electrical|mechanical|civil|\b(cse|ece|eee|b\.?tech|b\.?e|diploma|engineering)\b/i,/batch|graduat|passing|experience|fresher|class of/i,/cgpa|gpa|%|marks|backlog|arrear/i,/skill|python|sql|coding|test|interview|proficien|java|excel|programming/i,/lpa|ctc|salary|₹|stipend|package|bond|agreement|variable|fixed pay/i,/location|deadline|last date|register by|apply by|remote|hybrid|office/i]
+let revision=0
+function resetAnalysis(){revision++;$('#report').replaceChildren();$('#review').disabled=false}
+$('#jd').oninput=resetAnalysis
+$('#example').onclick=()=>{
+ $('#jd').value='Practice example · fictional role\nData intern · Pune office\nEligible branches: Civil, Mechanical and Electrical\n2027 graduating batch. Minimum 7 CGPA and no active backlogs.\nSkills: SQL and Excel. Online test and interview.\nStipend: ₹12,000 per month. Conversion is not guaranteed.'
+ resetAnalysis()
+}
+$('#clearJD').onclick=()=>{$('#jd').value='';resetAnalysis()}
+function reportLine(title,content){
+ const block=document.createElement('div'),label=document.createElement('strong'),p=document.createElement('p')
+ label.textContent=title;p.textContent=content;block.append(label,p);$('#report').append(block)
+}
+$('#review').onclick=async()=>{
+ resetAnalysis()
+ const token=revision
+ const jd=$('#jd').value.trim()
+ if(!jd)return reportLine('Add a description','Paste the job notice or load the fictional example.')
+ const lines=jd.split(/\n+/).map(x=>x.trim()).filter(Boolean)
+ const branch=state.branch
+ let ai=null
+ if($('#sendAI').checked){
+  $('#review').disabled=true
+  reportLine('Reviewing…','Looking for evidence in the job description.')
+  try{
+   const result=await fetch('/api/placement',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({jd,branch}),signal:AbortSignal.timeout(40000)})
+   if(result.ok)ai=await result.json()
+  }catch{}
+  if(revision!==token)return
+  $('#review').disabled=false
+  $('#report').replaceChildren()
+ }
+ reportLine(ai?'AI reading · '+branch:($('#sendAI').checked?'AI unavailable · local scan':'Local keyword scan')+' · '+branch,ai?ai.summary:'Review these original lines. Keywords can miss exclusions. No eligibility decision was made.')
+ topics.forEach((title,i)=>{
+  const found=ai?ai.evidence[i]:lines.filter(line=>patterns[i].test(line))
+  reportLine(title,found.length?found.join('\n'):'No supporting line identified. Confirm with the recruiter.')
+ })
+ reportLine('Ask before applying',ai?ai.question:'Can you confirm whether '+branch+' is accepted for my graduating batch, the backlog rules and the guaranteed fixed pay?')
+}
+$('#annual').oninput=e=>{
+ const n=e.target.valueAsNumber
+ $('#monthly').textContent=Number.isSafeInteger(n)&&n>0?'₹'+(n/12).toLocaleString('en-IN',{maximumFractionDigits:0})+' per month before deductions, assuming 12 equal payments.':'Enter a positive annual amount in whole rupees.'
+}
+if(localAPI)fetch('/api/status').then(r=>r.json()).then(data=>{
+ if(data.configured){
+  $('#sendAI').disabled=false
+  $('#connection').textContent='Optional AI sends the text and selected branch to OpenAI. Charges may apply. Review all conclusions against the original notice. Leave unchecked for local keyword matching.'
+ }
+}).catch(()=>{})
+
+if(!localAPI){
+ $('#sendAI').closest('label').hidden=true
+ $('#connection').textContent='This keyword scan runs on your device. Pasted text stays in this tab.'
+}
+drawRibbon()
+render()
+</script></html>
+
