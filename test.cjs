@@ -9,6 +9,15 @@ function smoke(){
  const cards=()=>document.querySelectorAll('.card')
  const box=()=>$('#steps input')
  try {
+ const theme=$('#themeToggle')
+ const initial=document.documentElement.dataset.theme
+ check(initial===(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'),'system theme')
+ for(const mode of ['dark','light','dark']){
+  if(document.documentElement.dataset.theme!==mode)theme.click()
+  check(theme.getAttribute('aria-pressed')===String(mode==='dark'),'theme button')
+  check(getComputedStyle(document.documentElement).colorScheme===(mode==='dark'?'dark':'normal'),'native theme')
+ }
+ check(localStorage.getItem('techbridge.theme')==='dark','saved dark mode')
  check(document.documentElement.scrollWidth<=innerWidth,'page width '+innerWidth)
  check(document.querySelector('a[download]').href.includes('Lathe'),'csv')
  check(cards().length===4,'paths')
@@ -127,6 +136,10 @@ function smoke(){
  check($('#records details').open,'reopen')
  $('.saveDrive').click()
  check(!$('#savedList button'),'remove')
+ const progress=JSON.stringify(state)
+ theme.click()
+ check(document.documentElement.dataset.theme==='light'&&localStorage.getItem('techbridge.theme')==='light','restore light mode')
+ check(progress===JSON.stringify(state),'theme switch preserves progress')
  check(document.documentElement.scrollWidth<=innerWidth,'dashboard width')
  document.body.textContent='PASS'
  }catch(e){document.body.textContent='FAIL '+e.message}
